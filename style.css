@@ -3,23 +3,10 @@
 @media(max-width:850px){.topbar nav{gap:15px}.topbar nav a{font-size:10px}.hero{gap:15px}.hero-art{transform:scale(.9)}.card-grid{gap:12px}.card-image{height:150px}}
 @media(max-width:680px){.topbar{height:68px;padding:0 18px}.topbar nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px;background:#100c18;border-bottom:1px solid var(--line);flex-direction:column;gap:17px}.topbar nav.open{display:flex}.topbar nav a{font-size:13px}.menu-btn{display:block}.youtube-btn{padding:9px 11px;font-size:10px}.hero{grid-template-columns:1fr;padding:65px 22px 50px;gap:5px}.hero h1{font-size:55px}.hero-art{height:290px;transform:scale(.85);margin-top:-8px}.hero-stats{gap:22px;margin-top:38px}.ticker{gap:12px;font-size:8px}.section{padding:62px 20px}.section-head{align-items:start;gap:15px;flex-direction:column}.section-head h2{font-size:36px}.card-grid{grid-template-columns:1fr}.card-image{height:195px}.section.alt>*{max-width:calc(100% - 40px)}.contact-section{margin:10px 20px 55px;padding:28px;align-items:flex-start;flex-direction:column}.contact-section h2{font-size:35px}.footer-links{gap:13px;flex-wrap:wrap}.admin-wrap{margin:35px auto}.admin-wrap h1{font-size:39px}.admin-toolbar{flex-direction:column}.admin-toolbar button{width:100%}.edit-fields{grid-template-columns:1fr}.edit-fields label:nth-child(3){grid-column:auto}.editor-head h2{font-size:20px}.admin-bottom{flex-direction:column}.admin-bottom button{width:100%}}
 
-/* GeekBlaze wordmark logo */
-.brand-logo{display:block;width:174px;height:48px;object-fit:contain;object-position:left center}
-.tag-logo{display:block;width:104px;height:26px;object-fit:contain}
-.brand{gap:8px}
-@media(max-width:700px){.brand-logo{width:142px;height:40px}.tag-logo{width:88px;height:22px}}
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: white;
-  font-weight: 800;
-  font-size: 22px;
-}
-
-.brand-logo {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-}
+/* GeekBlaze split brand assets: GB symbol + GeekBlaze wordmark */
+.brand{display:flex;align-items:center;gap:9px;flex-shrink:0;letter-spacing:0}
+.brand-logo{width:39px;height:39px;object-fit:contain;display:block}
+.brand-wordmark{width:126px;height:34px;object-fit:contain;display:block}
+footer .brand-logo{width:42px;height:42px}
+footer .brand-wordmark{width:140px;height:38px}
+@media(max-width:680px){.brand{gap:7px}.brand-logo{width:32px;height:32px}.brand-wordmark{width:104px;height:29px}}
